@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Help</title>
+<link rel="icon" href="strawberry.jpeg">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style1.css">
+</head>
+<body>
+<header><strong>Mental Health Tracker</strong><nav><a href="index.html">Home</a><a href="tips.html">Tips</a><a href="help.html" aria-current=page>Get Help</a></nav></header>
+<main>
+<h1>Get Help</h1>
+<img src="bear.jpeg" class="bear" alt="teddy bear">
+<section class="card help-card">
+<p><b>If you are struggling, you don't have to handle it alone.</b></p>
+<p>Talk to a friend, family member or counsellor.</p>
+<p>If you're not comfortable talking yet, that's okay. Write down how you feel.</p>
+<p>Protect your energy, and keep close the people who care about you.</p>
+<p>It's okay to not be okay.</p>
+
+</section>
+<section class="card"><h2>Helplines in Pakistan</h2><ul class="lines">
+<li>Umang <a href="tel:03117786264">0311 7786264</a></li>
+<li>Rozan Counselling <a href="tel:03041111741">0304 111 1741</a></li>
+<li>Taskeen <a href="tel:03168275336">0316 8275336</a></li>
+<li>Emergency (Rescue) <a href="tel:1122">1122</a></li>
+</ul></section>
+<section class="card"><h2>My journal</h2>
+<label for="journal">Saved only in this browser.</label>
+<textarea id="journal" rows="6" placeholder="Today I feel..."></textarea>
+<button class="main" onclick="saveJournal()">Save entry</button>
+<p id="saved" aria-live="polite"></p></section>
+</main>
+<footer>This is a self-check, not a medical diagnosis.</footer>
+<script src="script.js"></script>
+</body>
+</html>

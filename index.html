@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mental Health Tracker</title>
+<link rel="icon" href="strawberry.jpeg">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style1.css">
+</head>
+<body>
+<header><strong>Mental Health Tracker</strong><nav><a href="index.html" aria-current=page>Home</a><a href="tips.html">Tips</a><a href="help.html">Get Help</a></nav></header>
+<main>
+<div class="stickers"><img src="cherry.jpeg" class="patch p2" alt="cherries"><img src="bear.jpeg" class="patch p1" alt="teddy bear"><img src="strawberry.jpeg" class="patch p3" alt="strawberry"></div>
+<div class="hero">
+
+<h1>How is your heart doing?</h1><p>A gentle two-week check-in, just for you.</p></div>
+<section class="card" id="start">
+<h2>How are you feeling today?</h2>
+<div class="moods"><button data-mood="Happy">Happy</button><button data-mood="Okay">Okay</button><button data-mood="Low">Low</button><button data-mood="Stressed">Stressed</button></div>
+<p id="moodNote" aria-live="polite"></p>
+<p>Answer 10 questions about the last 2 weeks. Be honest with yourself.</p>
+<button class="main" onclick="startQuiz()">Start check-in</button>
+</section>
+<section class="card" id="quiz" hidden>
+<p id="count"></p>
+<div class="bar track"><span id="progress"></span><img src="strawberry.jpeg" id="runner" alt=""></div>
+<h2 id="question" aria-live="polite"></h2>
+<div class="options"><button onclick="answer(0)">Not at all</button><button onclick="answer(1)">Several days</button><button onclick="answer(2)">More than half the days</button><button onclick="answer(3)">Nearly every day</button></div>
+<button class="link" id="back" onclick="goBack()">Previous question</button>
+</section>
+<section class="card" id="result" hidden>
+<h2 id="score"></h2>
+<div class="bar"><span id="meter"></span></div>
+<p id="message"></p>
+<div class="urgent" id="urgent" hidden><p><b>You deserve support right now.</b> Some of your answers are about giving up or hurting yourself. Please call one of these, or tell someone near you today. If you are in danger, call 1122.</p><ul class="lines">
+<li>Umang <a href="tel:03117786264">0311 7786264</a></li>
+<li>Rozan Counselling <a href="tel:03041111741">0304 111 1741</a></li>
+<li>Taskeen <a href="tel:03168275336">0316 8275336</a></li>
+<li>Emergency (Rescue) <a href="tel:1122">1122</a></li>
+</ul></div>
+<button class="main" onclick="location.reload()">Try again</button>
+</section>
+<section class="card" id="history" hidden><h2>Your past check-ins</h2><ul id="list"></ul><button class="link" onclick="clearHistory()">Clear history</button></section>
+
+
+</main>
+<footer>This is a self-check, not a medical diagnosis.</footer>
+<script src="script.js"></script>
+</body>
+</html>
